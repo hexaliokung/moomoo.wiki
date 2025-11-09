@@ -9,3 +9,7 @@ src/
 ┣ components/
 ┣ pages/
 ┗ utils/
+
+## Lint & Format
+- ใช้ ESLint + Prettier
+- Commit ก่อน push ต้องผ่าน lint check
