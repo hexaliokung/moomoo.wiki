@@ -5,3 +5,7 @@
 - ใช้ PascalCase สำหรับ component/class
 
 ## Folder Structure
+src/
+┣ components/
+┣ pages/
+┗ utils/
